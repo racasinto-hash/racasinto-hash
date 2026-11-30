@@ -32,6 +32,7 @@ A customer, rider and merchant app plus a web admin & dispatch portal, serving K
 
 ### 💛 VELMORA — dating & community app *(in development, private)*
 Mobile app with user authentication, profiles, discovery and filtering.
+
 `React Native` `Expo` `TypeScript` `Supabase`
 
 ---
