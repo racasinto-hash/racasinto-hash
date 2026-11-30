@@ -1,94 +1,58 @@
+# Hi, I'm Rex Casinto 👋
 
-# 👋 Hi, I'm Rex Casinto
+**Full-stack mobile app developer** from South Cotabato, Philippines. I build and ship real-world apps with React Native, Expo and Supabase — from database design and security policies to the admin dashboard and the Play Store release.
 
-### Full-Stack App Developer | AI-Assisted Mobile App Development
+I use AI-assisted development workflows to move fast, and I focus on products that solve problems for real local users.
 
-I build mobile applications and digital products using modern development technologies and AI-assisted coding workflows.
-
-I enjoy turning ideas into functional applications — from UI design and mobile development to backend integration, databases, authentication, APIs, and application deployment.
-
----
-
-## 🚀 Featured Projects
-
-### 🧡 ORANGE RIDER
-A local pickup and delivery platform connecting customers, riders, and merchants.
-
-**Tech Stack:**
-- React Native
-- Expo
-- TypeScript
-- Supabase
-- PostgreSQL
-- GPS & Maps Integration
-
-**Features:**
-- Customer, rider, and merchant functionality
-- Pickup and delivery ordering
-- GPS-based location services
-- Order management
-- Real-time messaging
-- Push notifications
-- Admin management tools
-- Database security and access policies
+- 🛵 Currently building **ORANGE RIDER**, a pick-up & delivery platform in Google Play closed testing
+- 💼 Open to remote work, freelance projects and collaborations
+- 📫 Email: your-email@example.com
 
 ---
 
-### 💛 VELMORA
-A mobile dating platform featuring user profiles, discovery, and personalized filtering.
+## 🚀 Featured Project
 
-**Tech Stack:**
-- React Native
-- Expo
-- Supabase
-- TypeScript
+### 🧡 [ORANGE RIDER](https://github.com/racasinto-hash/orange-rider-portfolio) — local pick-up & delivery platform
 
-**Features:**
-- User authentication
-- Profile management
-- Profile discovery
-- Filtering functionality
-- Mobile-first UI design
+A customer, rider and merchant app plus a web admin & dispatch portal, serving Koronadal City, Banga and Surallah.
 
----
+- Route-based automatic fares using real road distance (OpenStreetMap / OSRM)
+- Four user roles on one Supabase backend, secured with Row Level Security
+- Live rider map, merchant menus & store hours, in-app messaging, multiple payment options
+- Admin portal (Vite, deployed on Vercel) for dispatch, verification, remittance, and adjustable fares & commission
+- Crash reporting with Firebase Crashlytics; currently in Google Play closed testing
 
-## 🛠️ Technologies & Tools
+`React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `Vite` `Vercel`
 
-- React Native
-- Expo
-- TypeScript
-- JavaScript
-- Supabase
-- PostgreSQL
-- SQL
-- Git & GitHub
-- API Integration
-- AI-Assisted Development
+**[→ See screenshots and full case study](https://github.com/racasinto-hash/orange-rider-portfolio)**
 
 ---
 
-## 🤖 AI-Assisted Development
+## 🧪 Other Work
 
-I leverage AI-powered development tools to accelerate coding, debugging, prototyping, feature development, and problem-solving while building practical digital products.
-
----
-
-## 🎯 What I Do
-
-- Mobile Application Development
-- AI-Assisted App Development
-- UI/UX Implementation
-- Backend & Database Integration
-- API Integration
-- Application Prototyping
-- Debugging & Feature Development
+### 💛 VELMORA — dating & community app *(in development, private)*
+Mobile app with user authentication, profiles, discovery and filtering.
+`React Native` `Expo` `TypeScript` `Supabase`
 
 ---
 
-## 📫 Contact
+## 🛠️ Tech Stack
 
-Open to remote opportunities, freelance projects, collaborations, and innovative product development.
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
+## 🎯 What I Can Help With
 
-*Turning ideas into working digital products.*
+- Building mobile apps (Android-first) with React Native & Expo
+- Supabase backends: database schema, authentication, Row Level Security, storage
+- Admin dashboards and internal tools
+- Maps, location and route-based features
+- Preparing apps for Google Play release (testing tracks, data safety, crash reporting)
