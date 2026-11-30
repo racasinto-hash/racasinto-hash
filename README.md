@@ -6,7 +6,7 @@ I use AI-assisted development workflows to move fast, and I focus on products th
 
 - 🛵 Currently building **ORANGE RIDER**, a pick-up & delivery platform in Google Play closed testing
 - 💼 Open to remote work, freelance projects and collaborations
-- 📫 Email: your-email@example.com
+- 📫 Email: racasinto@gmail.com
 
 ---
 
